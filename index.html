@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>欢迎来到我的网页</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 粒子背景 -->
+    <canvas id="particles"></canvas>
+
+    <!-- 主题切换按钮 -->
+    <button id="themeToggle" class="theme-toggle" title="切换暗色/亮色模式">
+        <span class="icon-sun">☀️</span>
+        <span class="icon-moon">🌙</span>
+    </button>
+
+    <!-- 主内容 -->
+    <main class="container">
+        <!-- 头像区域 -->
+        <section class="hero">
+            <div class="avatar">👋</div>
+            <h1 class="title">你好，欢迎来访</h1>
+            <p class="subtitle">这是一个用 HTML + CSS + JavaScript 构建的简单网页</p>
+        </section>
+
+        <!-- 功能卡片 -->
+        <section class="cards">
+            <div class="card">
+                <div class="card-icon">🎨</div>
+                <h3>精美设计</h3>
+                <p>渐变色背景、平滑过渡动画、响应式布局，让页面焕发生机。</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🌓</div>
+                <h3>暗色模式</h3>
+                <p>一键切换亮色/暗色主题，保护眼睛，提升夜间浏览体验。</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>粒子动画</h3>
+                <p>Canvas 绘制的动态粒子背景，鼠标交互带来沉浸式体验。</p>
+            </div>
+        </section>
+
+        <!-- 计数器 -->
+        <section class="counter-section">
+            <p class="counter-label">你已经点击了下方按钮</p>
+            <span id="clickCount" class="counter-number">0</span>
+            <p class="counter-label">次</p>
+            <button id="clickBtn" class="click-btn">点我计数</button>
+            <button id="resetBtn" class="reset-btn">重置</button>
+        </section>
+
+        <!-- 时钟 -->
+        <section class="clock-section">
+            <div id="clock" class="clock">--:--:--</div>
+            <p class="clock-label">当前时间</p>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>用 ❤️ 和纯前端技术构建 | © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
